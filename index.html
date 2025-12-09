@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dodge Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HOME MENU -->
+    <div id="menu" class="menu-indie">
+        <h1>DODGE GAME</h1>
+        <h2>Choose Difficulty</h2>
+        <button data-diff="1">EASY</button>
+        <button data-diff="2">MEDIUM</button>
+        <button data-diff="3">HARD</button>
+        <div class="floating-squares"></div>
+    </div>
+
+    <!-- CANVAS -->
+    <canvas id="game"></canvas>
+
+    <!-- UI -->
+    <div id="ui">
+        <div id="player-ui">
+            <div class="label">PLAYER</div>
+            <div class="health-bar-bg">
+                <div id="player-health-bar" class="health-bar"></div>
+            </div>
+            <div id="player-score">Score: 0</div>
+        </div>
+        <div id="ai-ui">
+            <div class="label">AI</div>
+            <div class="health-bar-bg">
+                <div id="ai-health-bar" class="health-bar"></div>
+            </div>
+            <div id="ai-score">AI: 0</div>
+        </div>
+    </div>
+
+    <!-- WIN/LOSE OVERLAY -->
+    <div id="overlay" class="hidden">
+        <h1 id="overlay-title"></h1>
+        <p id="overlay-sub"></p>
+        <button id="restart-btn">Restart</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
